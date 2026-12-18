@@ -1,0 +1,34 @@
+{
+  "name": "tutorial-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "用 Remotion 制作教程视频，教程内容由数据文件驱动",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render",
+    "still": "remotion still",
+    "typecheck": "tsc",
+    "tts": "tsx scripts/tts/tts.ts",
+    "tts:check": "tsx scripts/tts/tts-diagnose.ts",
+    "frames": "tsx scripts/tools/step-frames.ts",
+    "style-frames": "tsx scripts/tools/style-frames.ts",
+    "pack-skill": "tsx scripts/tools/pack-skill.ts"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "4.0.548",
+    "@remotion/three": "^4.0.548",
+    "prism-react-renderer": "^2.4.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.548",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/three": "^0.187.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
